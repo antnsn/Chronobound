@@ -31,6 +31,7 @@ Spell IDs come from Classic. If something doesn't work on Forever, tell us on Cu
 - **Portal service**: post your portal offer in Trade with one key press; a sound and [Invite]/[Whisper] in chat when someone asks for a portal.
 - **Buff key** (Extras page): out of combat, each press casts the next thing a card asks for, then Arcane Intellect on the next group member in range who is missing it.
 - **Well Rested and Well Fed**: a countdown before they run out, with a sound if you like.
+- **Camp Benefits**: a countdown before the campfire buff runs out, and which ticked camp features it lacks.
 - **Carrot on a Stick** (Extras page, off by default): worn while you ride, in the trinket slot you pick; your own trinket goes back on when you get off. Not in instances, and never in combat.
 - **Explained**: hover over a card or button for a plain-word explanation of what it does and why (can be turned off).
 - **Your layout**: every frame can be moved, snapped to a grid and scaled (`/cb unlock`).
