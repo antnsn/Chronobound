@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.2.0
 
 - **The Decurse frame stays out of the way**: it only shows in combat, or when someone has a debuff you can remove (not in town while nobody needs it). Untick **Only in combat or when someone needs it** on the Decurse page to keep it up.
 - The Decurse frame's title no longer runs past the frame in the grid: it says **Decurse** when Remove Lesser Curse doesn't fit.
