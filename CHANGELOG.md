@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- **Unlock frames** in the options window steps the window aside so you can drag the frames; locking them brings it back. From LibBound.
+
 ## 0.2.0
 
 - **The Decurse frame stays out of the way**: it only shows in combat, or when someone has a debuff you can remove (not in town while nobody needs it). Untick **Only in combat or when someone needs it** on the Decurse page to keep it up.
