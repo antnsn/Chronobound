@@ -47,7 +47,7 @@ More in [Buff key](features/buff-key.html).
 
 Chronobound shows cards: one each for Arcane Intellect, your armor, water, food, Well-Rested and Well Fed. They only show up when something needs doing.
 
-1. Type `/cb unlock`, Shift-click the minimap button, or click **Unlock frames** at the bottom of the `/cb` window. Every card shows, with sample text.
+1. Type `/cb unlock`, Shift-click the minimap button, or click **Unlock frames** at the bottom of the `/cb` window. Every card shows, with sample text. The window steps aside while you drag and comes back when you lock.
 2. Drag each card where you want it. Scroll the mouse wheel over a card to resize it.
 3. Type `/cb lock`, or click **Lock** on the bar at the top of the screen.
 
