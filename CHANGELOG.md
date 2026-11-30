@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- **Clearcasting (Arcane Concentration)** (new **Procs** page): a painted hand holding a star of light while your next spell is free, in combat too (drawn by the game). Or the plain icon with its time left; a sound if you like.
+
 ## 0.2.1 beta 1
 
 - **Unlock frames** in the options window steps the window aside so you can drag the frames; locking them brings it back. From LibBound.
