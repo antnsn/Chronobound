@@ -42,3 +42,9 @@ With **Keep following it after it's gone** on, both say so, as a rebuff warning.
 **Right after you log in or change zones**, nothing is said for about 5 seconds. The game fills in your buffs a moment after loading.
 
 **Hover over a card** to read what the buff does, when [explanations](explanations.html) are on.
+
+## Riding and in town
+
+On the **Skin** page, under **General**: **Hide buff cards while mounted** and **Hide them in
+cities and inns** (both off by default). While one applies, every buff card and its warnings
+wait; a warning that was due comes when you get off or leave town.
