@@ -60,6 +60,10 @@ Chronobound is one of the Bound addons, one per class, built on the same core: L
 
 ## Changelog
 <!-- changelog:start -->
+### 0.2.2
+
+- **Hide buff cards while mounted** and **in cities and inns** (Skin page, General; both off by default): the buff cards and their warnings wait until you get off or leave town. From LibBound.
+
 ### 0.2.1
 
 - **Clearcasting (Arcane Concentration)** (new **Procs** page): a painted hand holding a star of light while your next spell is free, in combat too (drawn by the game). Or the plain icon with its time left; a sound if you like.
