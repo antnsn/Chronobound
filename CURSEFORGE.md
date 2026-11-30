@@ -60,6 +60,10 @@ Chronobound is one of the Bound addons, one per class, built on the same core: L
 
 ## Changelog
 <!-- changelog:start -->
+### 0.2.4
+
+- **Arcane Intellect lasts an hour on Forever**: the texts said half an hour.
+
 ### 0.2.3
 
 - **Painted Clearcasting shows in game now**: Forever blocked part of its setup (a script hook on the game's aura button), so the game's own icon showed instead. From LibBound.

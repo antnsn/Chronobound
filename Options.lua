@@ -17,7 +17,7 @@ local function BuffPage(UI)
 		p:Add(32)
 		p:Add(select(2, UI.Slider(p, p.y, "Warn with time left", key .. "Minutes", 1, 10, 1, " min")) + 8)
 	end
-	Block("Arcane Intellect", "intellect", "More mana. Lasts 30 minutes.")
+	Block("Arcane Intellect", "intellect", "More mana. Lasts an hour.")
 	Block("Armor", "armor", "Frost Armor, then Ice Armor when you learn it, or Mage Armor if you pick it below.")
 	p:Add(select(2, UI.Cycle(p, p.y, "Armor to keep up", { "Frost", "Mage" },
 		function() return ns.db.armorChoice end,

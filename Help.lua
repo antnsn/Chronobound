@@ -4,7 +4,7 @@ local _, ns = ...
 if ns.disabled then return end
 
 ns.Help = {
-	intellect = "Arcane Intellect raises your Intellect, so you have more mana for spells. It lasts half an hour: keep it on all the time.",
+	intellect = "Arcane Intellect raises your Intellect, so you have more mana for spells. It lasts an hour: keep it on all the time.",
 	armor = "Your armor spell (Frost Armor, later Ice Armor, or Mage Armor) protects you. Frost and Ice Armor also slow enemies that hit you. Keep one on all the time.",
 	water = "Mages make their own water. Drinking it brings your mana back after a fight, so you never have to buy any.",
 	food = "Mages make their own food too. Eating it brings your health back after a fight.",

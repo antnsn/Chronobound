@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.4
+
+- **Arcane Intellect lasts an hour on Forever**: the texts said half an hour.
+
 ## 0.2.3
 
 - **Painted Clearcasting shows in game now**: Forever blocked part of its setup (a script hook on the game's aura button), so the game's own icon showed instead. From LibBound.
