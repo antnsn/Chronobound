@@ -28,6 +28,7 @@ Spell IDs come from Classic. If something doesn't work on Forever, tell us on Cu
 - **Press Escape**: beside the game menu you get every teleport and portal you know (click to cast), the ones you'll learn later with their level, your Rune of Teleportation and Rune of Portals counts, and your Hearthstone.
 
 ## Also in it
+- **Dismiss a card**: right-click it, and it stays away until the problem is fixed.
 - **Riding or in town**: buff cards can wait while you're mounted or in a city or inn (Skin page, off by default).
 - **Clearcasting (Arcane Concentration)**: a painted star of light while your next spell is free, in combat too. Procs page, sound optional.
 - **Portal service**: post your portal offer in Trade with one key press; a sound and [Invite]/[Whisper] in chat when someone asks for a portal.

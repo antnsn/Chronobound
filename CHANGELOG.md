@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- **Right-click a card to dismiss it** until it is fixed: it stays away through a fight or a ride, and comes back the next time it is needed. A right-click never casts. From LibBound 62.
+
 ## 0.2.4
 
 - **Arcane Intellect lasts an hour on Forever**: the texts said half an hour.

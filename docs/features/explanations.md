@@ -19,6 +19,10 @@ Hover over:
 
 The water and food cards have their own explanation when you can make a better rank: new food or water brings back more, so conjure fresh and throw the old away when you need the space.
 
+### Dismiss a card
+
+Right-click a card to make it go away until the problem is fixed. It stays away through a fight, a ride or a trip through town; once the problem is fixed (the buff is back up, for example), the dismissal is over and the card comes back the next time it is needed. A right-click never casts. Left clicks on a card still cast where the card casts, and otherwise go through to whatever is behind it. `/cb unlock` shows dismissed cards too, so you can place them.
+
 ## How to use it
 
 Explanations are on by default. Turn them off on the **Skin** page in `/cb`, or type `/cb explain`. The same command turns them on again.
