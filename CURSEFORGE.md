@@ -61,6 +61,10 @@ Chronobound is one of the Bound addons, one per class, built on the same core: L
 
 ## Changelog
 <!-- changelog:start -->
+### 0.2.5
+
+- **Right-click a card to dismiss it** until it is fixed: it stays away through a fight or a ride, and comes back the next time it is needed. A right-click never casts. From LibBound 62.
+
 ### 0.2.4
 
 - **Arcane Intellect lasts an hour on Forever**: the texts said half an hour.
