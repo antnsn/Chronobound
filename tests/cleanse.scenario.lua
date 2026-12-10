@@ -24,9 +24,10 @@ end
 local row = wb.frame("ChronoboundCleanseRow1")
 wb.check(row ~= nil and row.data ~= nil, "the afflicted member gets a row")
 wb.expect("on them", row:GetAttribute("unit"), "party1")
-wb.expect("left click: Remove Lesser Curse", row:GetAttribute("spell1"), "Remove Lesser Curse")
+wb.expect("left click: Remove Lesser Curse on them", row:GetAttribute("macrotext1"), "/cast [@party1,help,nodead] Remove Lesser Curse")
 if m == "first" then
-	wb.expect("as a spell", row:GetAttribute("type1"), "spell")
+	-- a macro with the unit written in: type "spell" cast on the player on Forever (LibBound 74)
+	wb.expect("as a macro", row:GetAttribute("type1"), "macro")
 elseif m == "keys" then
 	wb.ns.db.clKey, wb.ns.db.clKey2 = "F", "G"
 	wb.ns.ApplyCleanseKey()
@@ -60,4 +61,13 @@ if m == "first" then
 	wb.check(wb.printed("aurasSecret true"), "the probe says auras are secret")
 	G.C_UnitAuras.GetAuraDataByIndex = real
 	rawset(G, "C_Secrets", nil)
+end
+-- out of range: the row is nearly gone (LibBound 74)
+if m == "first" then
+	wb.fire("UNIT_AURA", "party1")
+	wb.advance(1)
+	wb.expect("in range: full alpha", string.format("%.2f", row:GetAlpha()), "1.00")
+	s.group.members[1].far = true
+	wb.advance(1)
+	wb.expect("out of range: faint", string.format("%.2f", row:GetAlpha()), "0.20")
 end
