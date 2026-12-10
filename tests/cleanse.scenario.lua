@@ -40,3 +40,10 @@ elseif m == "keys" then
 	wb.slash("/cb ignore Bad Curse")
 	wb.check(wb.ns.db.clIgnore["bad curse"], "/cb ignore keeps a debuff name")
 end
+-- /cb cleanse: the probe prints what the frame sees and saves it (LibBound 68)
+if m == "first" then
+	wb.slash("/cb cleanse")
+	wb.check(wb.printed("button 1: Remove Lesser Curse"), "the probe names the spell")
+	wb.check(wb.printed("Curse,id 111"), "the probe lists the debuff with its type")
+	wb.check(wb.ns.db.clProbe and #wb.ns.db.clProbe.lines > 3, "the probe is saved")
+end
