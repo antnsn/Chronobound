@@ -47,3 +47,17 @@ if m == "first" then
 	wb.check(wb.printed("Curse,id 111"), "the probe lists the debuff with its type")
 	wb.check(wb.ns.db.clProbe and #wb.ns.db.clProbe.lines > 3, "the probe is saved")
 end
+-- auras secret outside combat (a battleground): the scan stops reading them, no error (LibBound 70)
+if m == "first" then
+	local reads = 0
+	local real = G.C_UnitAuras.GetAuraDataByIndex
+	G.C_UnitAuras.GetAuraDataByIndex = function(...) reads = reads + 1 return real(...) end
+	rawset(G, "C_Secrets", { ShouldAurasBeSecret = function() return true end })
+	wb.fire("UNIT_AURA", "party1")
+	wb.advance(2)
+	wb.expect("no aura reads while they are secret", reads, 0)
+	wb.slash("/cb cleanse")
+	wb.check(wb.printed("aurasSecret true"), "the probe says auras are secret")
+	G.C_UnitAuras.GetAuraDataByIndex = real
+	rawset(G, "C_Secrets", nil)
+end
