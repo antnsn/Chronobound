@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- **The decurse frame's background and border can be turned off** (option **Background and border**). The class outlines are thicker and the cells sit further apart. From LibBound 76.
 - **Class colours in the grid.** Each cell has an outline in the player's class colour, as in Decursive; yours is thicker. From LibBound 75.
 - **A click removes the debuff from the player you click.** It used to land on you. From LibBound 74.
 - **Players out of range are clearer.** Their cell is nearly gone, and out of combat a click on it does nothing (in combat the game doesn't let addons change that). From LibBound 74.
