@@ -80,7 +80,7 @@ Bound.InstallSkin(ns, {
 	skins = { frost = frost },
 	order = { "frost", "blizzard", "flat" },
 	default = "frost",
-	about = { frost = "Ice-blue frosted glass with crystal corners and a slow cold rim." },
+	about = { frost = "Ice-blue frosted glass, crystal corners, a cold rim." },
 })
 Bound.InstallBuffTimers(ns)
 Bound.InstallMinimap(ns)

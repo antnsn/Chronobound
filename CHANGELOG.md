@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- **Options pages fit.** The Camp page's Enchanted Lute switch fits on one line, and the frost skin's description is no longer cut off on the **Skin** page. From LibBound 93.
+
 ## 0.3.0
 
 - **The decurse frame's background and border can be turned off** (option **Background and border**). The class outlines are thicker and the cells sit further apart. From LibBound 76.
