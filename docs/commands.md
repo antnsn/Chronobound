@@ -37,6 +37,7 @@ Everything in Chronobound can be set in the options window (`/cb`). These chat c
 | `/cb grid` | Turns snapping to the grid on or off. |
 | `/cb grid 30` | Sets the grid size (4 to 100) and turns snapping on. |
 | `/cb minimap` | Shows or hides the minimap button. |
+| `/cb stats` | Shows or hides the [stats panel](features/stats.html) beside the character sheet. |
 
 ## Explanations
 

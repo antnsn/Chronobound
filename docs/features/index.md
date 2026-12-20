@@ -20,3 +20,4 @@ Chronobound does the small mage jobs for you. Each page below covers one of them
 - [Quality of life](quality-of-life.html): the minimap button, and moving and resizing frames.
 - [Decurse](decurse.html): a grid of your group that lights up when someone has a Curse you can remove.
 - [Skins](skins.html): Frost crystal, classic Blizzard or flat, to match the rest of your UI.
+- [Stats](stats.html): the stats your spec gears for, in a panel beside the character sheet.
