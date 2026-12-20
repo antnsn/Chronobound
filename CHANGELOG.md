@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- **Stats beside the character sheet** (new **Stats** page): a panel on the right of the character sheet with the stats your spec gears for (spell hit, your tree's spell power, spell crit, Intellect). It picks the spec from your talent points; on the page you can pick another, and tick any row on or off. Hit reads `5.0% / 8%`: what you have and the cap, green once you reach it (the caps are settings). The first switch on the page, or `/cb stats`, turns the whole panel off. From LibBound 94.
 - **Options pages fit.** The Camp page's Enchanted Lute switch fits on one line, and the frost skin's description is no longer cut off on the **Skin** page. From LibBound 93.
 
 ## 0.3.0

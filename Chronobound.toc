@@ -20,4 +20,5 @@ Travel.lua
 Service.lua
 Decurse.lua
 Procs.lua
+Stats.lua
 Options.lua
