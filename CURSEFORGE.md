@@ -30,6 +30,7 @@ Spell IDs come from Classic. If something doesn't work on Forever, tell us on Cu
 ## Also in it
 - **Dismiss a card**: right-click it, and it stays away until the problem is fixed.
 - **Riding or in town**: buff cards can wait while you're mounted or in a city or inn (Skin page, off by default).
+- **Show when** (Reminders page): per buff reminder, always, only in a group, or not in a raid.
 - **Clearcasting (Arcane Concentration)**: a painted star of light while your next spell is free, in combat too. Procs page, sound optional.
 - **Portal service**: post your portal offer in Trade with one key press; a sound and [Invite]/[Whisper] in chat when someone asks for a portal.
 - **Buff key** (Extras page): out of combat, each press casts the next thing a card asks for, then Arcane Intellect on the next group member in range who is missing it. In combat it casts your armor and Arcane Intellect on you, one per press.
