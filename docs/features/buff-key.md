@@ -44,7 +44,7 @@ Arcane Intellect for the group follows the **Show** switch in the Arcane Intelle
 ## Good to know
 
 **Does it work in combat?**
-No. The game does not let addons pick targets for you in combat. Buff before the pull.
+Only for your own buffs: see [In combat](#in-combat). The game does not let addons pick targets for you in combat, so the group is buffed before the pull.
 
 **It conjured water when I wanted to buff the group.**
 The cards come first. When the water card is up, the key conjures until the card goes away, then moves on to the group. Lower **Water: warn at** on the **Food & water** page if it conjures too early for you.
@@ -59,3 +59,14 @@ No. Your own Arcane Intellect comes from the Arcane Intellect card, which comes 
 You can't set the key in combat. Try again after the fight.
 
 **The key overrides what the key did before** while Chronobound is loaded. Clear it on the **Extras** page to get your old binding back.
+
+## In combat
+
+In a fight each press casts your armor (Frost, Ice or Mage Armor) and Arcane Intellect on you (for example Frost Armor, then Arcane Intellect). The other things the key does wait for the fight to end.
+
+- Each press casts **one** buff. The order is set before the fight: first the buffs that were missing or about to run out, then the rest.
+- The game hides your buffs from addons in combat and does not let an addon change a key then. So the key can't skip a buff you already have: it casts it again, for what it costs.
+- A cast the game refuses (not enough mana, or a stronger version already on you) is tried again on the next press; the key does not move on to the next buff.
+- After the last buff it starts again from the first. After the fight it starts from the first too.
+- A buff's card goes away when the key casts it, and comes back after the fight if the buff is not there.
+- A buff with **Show** off is left out.

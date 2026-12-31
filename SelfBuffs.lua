@@ -18,6 +18,10 @@ local function ArmorSpell()
 	return Name(D.iceArmor) or Name(D.frostArmor)
 end
 ns.ArmorSpell = ArmorSpell
+local ARMOR_IDS = {}
+for _, list in ipairs({ D.frostArmor, D.iceArmor, D.mageArmor }) do
+	for _, id in ipairs(list) do ARMOR_IDS[#ARMOR_IDS + 1] = id end
+end
 
 ns.MakeBuffTimer({
 	key = "intellect", point = "aiPoint", frameName = "ChronoboundIntellectFrame",
@@ -25,6 +29,9 @@ ns.MakeBuffTimer({
 	names = function() return { BuffName(D.intellect, "Arcane Intellect"), BuffName(D.brilliance, "Arcane Brilliance") } end,
 	active = function() return ns.BestRank(D.intellect) ~= nil end,
 	cast = function() return Name(D.intellect) end,
+	-- in a fight the buff key casts it on you (LibBound 97): a cast right after a press counts as up
+	-- (it can also go on someone else, so no other cast does)
+	keyIDs = D.intellect, duration = 3600, -- 1 hour on Forever
 	explain = ns.Help.intellect,
 	goneText = "Missing: click to cast",
 })
@@ -39,6 +46,8 @@ ns.MakeBuffTimer({
 	end,
 	active = function() return ArmorSpell() ~= nil end,
 	cast = ArmorSpell,
+	-- the armors only go on you: a cast of one means it is up, in a fight too (buffs are hidden there)
+	castIDs = ARMOR_IDS, duration = 1800,
 	explain = ns.Help.armor,
 	goneText = "Missing: click to cast",
 })
